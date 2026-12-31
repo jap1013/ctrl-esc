@@ -1,0 +1,44 @@
+#gameNotification {
+
+    position: fixed;
+
+    top: 20px;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    background: black;
+
+    color: white;
+
+    padding: 10px;
+
+    z-index: 99999;
+
+    display: none;
+
+}
+
+
+#gameContainer {
+    display: inline-block;
+}
+
+#taskPanel {
+
+    position: absolute;
+
+    left: 750px;
+
+    top: 20px;
+
+    width: 250px;
+
+    padding: 10px;
+
+    background: white;
+
+    border: 2px solid black;
+
+}
